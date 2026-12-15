@@ -1,0 +1,1 @@
+Asset logos: cryptocurrency-icons package 0.18.1, https://github.com/spothq/cryptocurrency-icons. Original SVGs downloaded without alteration from jsDelivr. Refer to LICENSE.md. Logos identify assets, not partnerships or recommendations.

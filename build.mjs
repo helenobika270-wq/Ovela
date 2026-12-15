@@ -1,0 +1,18 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const read=p=>readFile(path.join(root,p),'utf8');
+const asset=async(p,type)=>`data:${type};base64,${(await readFile(path.join(root,p))).toString('base64')}`;
+let css=await read('src/styles.css');
+css+='\n'+await read('src/welcome.css');
+css=css.replace('/public/assets/geist.ttf',await asset('public/assets/geist.ttf','font/ttf'));
+let js='';
+for(const file of ['model','components','views','app'])js+=(await read(`src/${file}.js`)).replace(/^import .*;\r?\n/gm,'').replace(/^export /gm,'')+'\n';
+js=js.replace('const paths =','const e = escapeHTML;\nconst paths =');
+for(const name of ['track','protect','grow','track-welcome'])js=js.replaceAll(`/public/assets/${name}.png`,await asset(`public/assets/${name}.png`,'image/png'));
+let html=await read('index.html');
+html=html.replace('<link rel="stylesheet" href="/src/welcome.css">','');
+html=html.replace('<link rel="stylesheet" href="/src/styles.css">',`<style>${css}</style>`).replace('<script type="module" src="/src/app.js"></script>','').replace('</body>',`<script type="module">${js}</script></body>`);
+await writeFile(path.join(root,'Ovela.html'),html);
+console.log('Built Ovela.html — open directly in any modern browser.');

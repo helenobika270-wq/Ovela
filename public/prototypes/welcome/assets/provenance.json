@@ -1,0 +1,13 @@
+{
+  "coins": {
+    "source": "public/assets/grow.png — original user-supplied approved illustration",
+    "operation": "Image-tool transparent background cleanup; retain three lavender coins, arrangement and frosted material",
+    "originalPreserved": true
+  },
+  "star": {
+    "source": "User-supplied codex-clipboard-c5c68cf9-c248-4ef6-82eb-1e62564cb456.png",
+    "operation": "Image-tool extraction of metallic four-point star, followed by halo removal",
+    "originalPreserved": true
+  },
+  "scope": "Isolated Direction B prototype only. Edited derivatives, not lossless crops. No generated financial UI or background."
+}

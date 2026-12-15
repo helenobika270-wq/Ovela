@@ -1,0 +1,47 @@
+/* Isolated Direction B. No selectors reach Direction A or onboarding. */
+body{background:var(--canvas)}
+.direction-b{width:100%;max-width:460px;min-height:100svh;margin-inline:auto;overflow:hidden;position:relative;background:linear-gradient(158deg,var(--primary) 0%,#8C80E1 22%,var(--lavender) 55%,var(--canvas) 74%)}
+.b-header{height:80px;padding:24px 28px 12px;position:relative;z-index:5;display:flex;align-items:center}
+.b-header .brand{color:var(--surface);font-size:32px}
+.direction-b main{display:flex;flex-direction:column;min-height:calc(100svh - 104px)}
+.b-scene{position:relative;flex:1;min-height:354px;isolation:isolate}
+.b-circles{position:absolute;inset:0;z-index:-1;pointer-events:none;mask-image:linear-gradient(to bottom,transparent 0px,#000 110px);-webkit-mask-image:linear-gradient(to bottom,transparent 0px,#000 110px)}
+.b-circle{position:absolute;left:50%;top:200px;transform:translate(-50%,-50%);border-radius:50%;border:1px solid #FFFFFF55}
+.b-circle.outer{width:456px;height:456px;background:#FFFFFF0F}
+.b-circle.middle{width:352px;height:352px;background:#FFFFFF16}
+.b-circle.inner{width:248px;height:248px;background:#FFFFFF22}
+.financial-ui{position:absolute;background:var(--surface);color:var(--ink);border-radius:16px;width:300px;height:76px;box-shadow:0 10px 22px #6558D324,0 3px 7px #6558D310;font-variant-numeric:tabular-nums}
+.portfolio{left:24px;top:88px;padding:8px 20px;transform:rotate(-5deg);z-index:3}
+.portfolio-label{display:block;font-size:11px;line-height:1.5;color:var(--muted)}
+.portfolio strong{font-size:29px;font-weight:550;letter-spacing:-.04em;line-height:1.3;display:block;margin-top:2px}
+.portfolio strong span{color:var(--muted);font-weight:450}
+.portfolio-symbol{position:absolute;right:17px;top:16px;width:18px;height:18px;color:var(--primary)}
+.b-coins{position:absolute;width:190px;height:190px;object-fit:contain;right:-5px;top:-8px;z-index:2;transform:rotate(9deg)}
+.stablecoin{top:158px;left:62px;display:flex;align-items:center;gap:10px;padding:14px;transform:rotate(4deg);z-index:4}
+.coin-symbol{width:34px;height:34px;display:grid;place-items:center;color:var(--primary);flex-shrink:0}
+.coin-symbol svg{width:32px;height:32px}
+.stablecoin-copy{flex:1;min-width:0}
+.stablecoin-copy strong{display:block;font-size:13px;font-weight:600;line-height:1.4}
+.stablecoin-copy span{display:block;font-size:10px;color:var(--muted);margin-top:4px;white-space:nowrap}
+.stablecoin-value{font-size:13px;letter-spacing:-.02em;font-weight:550}
+.b-star{position:absolute;left:-17px;top:264px;width:140px;height:140px;object-fit:contain;transform:rotate(-13deg);z-index:6}
+.treasury{top:228px;left:30px;padding:15px 14px;display:flex;align-items:center;gap:10px;transform:rotate(-1deg);z-index:3}
+.treasury-icon{color:var(--primary);width:27px;height:27px;flex-shrink:0}
+.treasury-icon svg{width:25px;height:25px}
+.treasury>div{flex:1}
+.treasury strong{display:block;font-size:12px;font-weight:550;line-height:1.4}
+.treasury span:not(.treasury-icon){display:block;font-size:10px;line-height:1.5;color:var(--muted);margin-top:4px;white-space:nowrap}
+.treasury-arrow{width:16px;height:16px;color:var(--primary);flex-shrink:0}
+.b-copy{padding:28px 28px 0;flex-shrink:0}
+.b-copy h1{font-size:46px;font-weight:550;line-height:1.04;letter-spacing:-.04em;text-wrap:initial}
+.b-copy p{font-size:14px;line-height:1.55;color:var(--ink);margin-top:18px;max-width:334px;text-wrap:pretty}
+.b-actions{padding:26px 28px max(20px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:5px;flex-shrink:0}
+.b-actions .primary{width:100%;position:relative;min-height:56px}
+.b-actions .primary .icon{position:absolute;right:22px;width:20px;height:20px}
+.b-actions .text{min-height:44px;font-size:14px}
+@media(max-width:359px){.financial-ui{width:calc(100% - 56px)}.portfolio{left:16px}.portfolio strong{font-size:27px}.b-coins{right:-24px;width:170px}.stablecoin{left:40px;padding:13px 10px;gap:7px}.stablecoin-copy span{font-size:9px}.treasury{left:18px;padding:14px 10px;gap:7px}.treasury span:not(.treasury-icon){font-size:9px}.b-star{left:-13px}.b-copy,.b-actions{padding-inline:24px}.b-copy h1{font-size:42px}}
+@media(max-height:760px){.b-header{height:70px;padding-top:16px}.direction-b main{min-height:calc(100svh - 94px)}.b-scene{min-height:314px}.portfolio{top:48px}.b-coins{top:-24px}.stablecoin{top:118px}.b-star{top:224px}.treasury{top:188px}.b-copy{padding-top:20px}.b-copy h1{font-size:40px}.b-copy p{font-size:13px;margin-top:14px}.b-actions{padding-top:20px;padding-bottom:16px}}
+
+/* Keep approved composition when removing the secondary entry action. */
+.b-entry-space{display:block;height:50px}
+

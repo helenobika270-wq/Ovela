@@ -1,0 +1,8 @@
+{
+  "source": "track.png",
+  "sourceOrigin": "User-supplied ovela.PNG, left 724x724 crop",
+  "operation": "Image-tool background cleanup: remove surrounding haze, blur cloud and floor shadow; preserve original orbital arrangement, colors and frosted glass material.",
+  "transparency": true,
+  "scope": "Welcome only",
+  "originalPreserved": true
+}
