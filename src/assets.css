@@ -7,6 +7,8 @@
 
 .a-selected>.h-token-fallback{flex:0 0 36px;width:36px;height:36px}.a-manager .a-body>button.text-link{min-height:44px}
 
+.a-attribution{font-size:11px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}.a-attribution a{color:var(--primary);text-underline-offset:2px}
+
 /* Preserve logo aspect ratio and prevent flex compression on narrow phones. */
 .a-results img,.a-selected img,.p-coin>img,.p-detail-title>img,.h-assets img,.h-source>img,.a-provider-links img,.ob-wallet-logo{object-fit:contain;flex-shrink:0;aspect-ratio:1}
 html[data-input="pointer"] .sheet-close.icon-button,html[data-input="pointer"] .dialog .icon-button[aria-label^="Close"],html[data-input="pointer"] .dialog .icon-button[aria-label^="Remove"]{outline:none!important}
