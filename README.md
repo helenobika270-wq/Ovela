@@ -10,6 +10,10 @@ Digital asset information is fragmented and often assumes users already understa
 
 [Open Ovela](https://ovela-tau.vercel.app)
 
+## Demo Video
+
+[Watch the Ovela demo on X](https://x.com/bilionaireraven/status/2132981975661048086?a=lBbzdRpMcYdS4Vy92pA&s=46)
+
 ## Product screenshots
 
 These 3× mobile captures are pitch-deck examples. Portfolio figures and chart in the Home capture are **illustrative**, not wallet funds or live account data. The other screens use sample presentation data where noted in the image. They do not imply purchases, deposits, or investment returns.
